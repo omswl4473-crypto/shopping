@@ -12,7 +12,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E489191-000/00",
   "image": "images/uniqlo-489191.jpg",
@@ -65,7 +65,7 @@
   "original_price": 149000,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487931-000/00?colorDisplayCode=38",
   "image": "images/uniqlo-487931.jpg",
@@ -97,6 +97,7 @@
    "09 BLACK / S",
    "10 PINK / XS",
    "10 PINK / S",
+   "10 PINK / M",
    "10 PINK / L",
    "10 PINK / XXL",
    "10 PINK / 3XL",
@@ -130,7 +131,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487207-000/00?colorDisplayCode=34",
   "image": "images/uniqlo-487207.jpg",
@@ -173,7 +174,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00?colorDisplayCode=26",
   "image": "images/uniqlo-487929.jpg",
@@ -224,7 +225,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E482321-000/00?colorDisplayCode=02",
   "image": "images/uniqlo-482321.jpg",
@@ -274,7 +275,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E491268-000/00",
   "image": "images/uniqlo-491268.jpg",
@@ -312,7 +313,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487185-000/00",
   "image": "images/uniqlo-487185.jpg",
@@ -370,8 +371,8 @@
   "original_price": 24900,
   "sale_price": 19900,
   "sale_label": "2026/11/17부터 가격인하 / 옵션할인",
-  "official_available": true,
-  "availability_note": "일부 옵션 품절",
+  "official_available": false,
+  "availability_note": "공홈 전 옵션 품절",
   "sold_out": [
    "03 GRAY / XS",
    "03 GRAY / S",
@@ -381,13 +382,14 @@
    "03 GRAY / XXL",
    "03 GRAY / 3XL",
    "32 BEIGE / XS",
+   "32 BEIGE / S",
    "32 BEIGE / M",
    "32 BEIGE / L",
    "32 BEIGE / XL",
    "32 BEIGE / XXL",
    "32 BEIGE / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
  },
@@ -441,15 +443,19 @@
    "10 PINK / XXL",
    "10 PINK / 3XL",
    "19 WINE / XS",
+   "19 WINE / S",
    "19 WINE / M",
    "19 WINE / L",
    "19 WINE / XXL",
    "19 WINE / 3XL",
+   "42 YELLOW / XS",
    "42 YELLOW / S",
+   "42 YELLOW / M",
+   "42 YELLOW / L",
    "42 YELLOW / XXL",
    "42 YELLOW / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -499,7 +505,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -552,7 +558,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -638,7 +644,7 @@
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "verified_by": "공홈 상품 페이지 (웹 검색으로 찾음)",
   "other_sources": [
    {
@@ -688,10 +694,11 @@
    "62 BLUE / 23",
    "62 BLUE / 24",
    "62 BLUE / 25",
+   "62 BLUE / 26",
    "62 BLUE / 27",
    "62 BLUE / 28"
   ],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
  },
@@ -738,7 +745,7 @@
    "55 GREEN / XXL",
    "55 GREEN / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00",
+  "price_checked": "2026-12-03 00:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
  },
@@ -786,7 +793,7 @@
    "34 BROWN / XXL",
    "34 BROWN / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00"
+  "price_checked": "2026-12-03 00:00"
  },
  {
   "id": 25,
@@ -822,8 +829,8 @@
   "original_price": 29900,
   "sale_price": 19900,
   "sale_label": "2026/11/17부터 가격인하",
-  "official_available": true,
-  "availability_note": "일부 옵션 품절",
+  "official_available": false,
+  "availability_note": "공홈 전 옵션 품절",
   "sold_out": [
    "00 WHITE / XS",
    "00 WHITE / S",
@@ -841,10 +848,13 @@
    "35 BROWN / 3XL",
    "63 BLUE / XS",
    "63 BLUE / S",
+   "63 BLUE / M",
+   "63 BLUE / L",
+   "63 BLUE / XL",
    "63 BLUE / XXL",
    "63 BLUE / 3XL"
   ],
-  "price_checked": "2026-12-02 18:00"
+  "price_checked": "2026-12-03 00:00"
  },
  {
   "id": 26,
@@ -889,7 +899,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-02 18:00"
+  "price_checked": "2026-12-03 00:00"
  },
  {
   "id": 34,
@@ -976,7 +986,7 @@
   "sold_out": [
    "30 NATURAL / 33"
   ],
-  "price_checked": "2026-12-02 18:00"
+  "price_checked": "2026-12-03 00:00"
  },
  {
   "id": 42,
@@ -1016,6 +1026,6 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-02 18:00"
+  "price_checked": "2026-12-03 00:00"
  }
 ]
