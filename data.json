@@ -52,7 +52,9 @@
     "ad": "표시 없음",
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
    }
-  ]
+  ],
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 2,
@@ -120,7 +122,9 @@
    "41 YELLOW / 3XL"
   ],
   "ad": "표시 없음",
-  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 3,
@@ -165,7 +169,9 @@
    "09 BLACK / 42"
   ],
   "ad": "표시 없음",
-  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 4,
@@ -216,7 +222,9 @@
     "ad": "표시 없음",
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
    }
-  ]
+  ],
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 5,
@@ -265,8 +273,17 @@
     "note": "니트 소개 1번, 네이비 착용",
     "ad": "표시 없음",
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
+   },
+   {
+    "source_url": "https://www.instagram.com/reel/DgeHrCeTdCH/",
+    "influencer": "@_miiheee",
+    "note": "본인 댓글: 3D니트크루넥스웨터(워셔블)",
+    "ad": "표시 없음",
+    "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-12-04 원본 게시물 확인)"
    }
-  ]
+  ],
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 7,
@@ -304,7 +321,9 @@
   "availability_note": null,
   "sold_out": [],
   "ad": "표시 없음",
-  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
+  "platforms_checked": "2026-12-04",
+  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
  },
  {
   "id": 10,
@@ -576,6 +595,13 @@
     "note": "그레이 착용. 본인 말로는 이전 버전이고 현재 리뉴얼된 제품과 거의 같다고 함",
     "ad": "표시 없음",
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
+   },
+   {
+    "source_url": "https://www.instagram.com/reel/DgevxKnTEtC/",
+    "influencer": "@whatsuha",
+    "note": "캡션: 69 NAVY",
+    "ad": "표시 없음",
+    "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음. 본인이 유니클로 직원이라고 밝힘 (2026-12-04 원본 게시물 확인)"
    }
   ]
  },
@@ -946,13 +972,19 @@
   "official_price": null,
   "verified": false,
   "product_url": "https://store.ohou.se/goods/48753",
-  "image": null,
-  "image_url": null,
+  "image": "images/resem-39.jpg",
+  "image_url": "https://prs.ohousecdn.com/apne2/any/uploads/productions/v1-455948952440832.jpg?w=1200",
   "note": "오늘의집 유료광고 게시물. 영상 속 우드(내추럴) 프레임 전신거울. 가격 39,900원은 오늘의집 판매가(27% 할인 표시, 배송비 별도), 브랜드 자체 공식몰은 확인 못 함. 게시물 할인: 11.25~12.1 15% 쿠폰(댓글 신청). 원본 게시물: https://www.instagram.com/p/DgJwRFQs70y/",
   "original_price": 54900,
   "sale_price": 39900,
   "sale_label": "오늘의집 특가 (쿠폰 적용 시 35,910원 · 배송비 15,000원 착불)",
-  "price_checked": "2026-11-27 10:25"
+  "price_checked": "2026-11-27 10:25",
+  "image_source": "오늘의집 상품 페이지 og:image",
+  "retry": {
+   "count": 1,
+   "last": "2026-12-04 12:58",
+   "note": "오늘의집 상품 페이지(store.ohou.se/goods/48753)에서 대표 사진(og:image) 가져옴"
+  }
  },
  {
   "id": 41,
@@ -1036,5 +1068,190 @@
   "availability_note": null,
   "sold_out": [],
   "price_checked": "2026-12-04 12:00"
+ },
+ {
+  "id": 44,
+  "added": "2026-12-04T13:05:00+09:00",
+  "source_url": "https://www.instagram.com/reel/DgeHrCeTdCH/",
+  "influencer": "@_miiheee",
+  "ad": "표시 없음",
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-12-04 원본 게시물 확인)",
+  "brand": "유니클로",
+  "name": "보아후리스크롭베스트",
+  "item_no": "492482",
+  "price": 49900,
+  "official_price": 49900,
+  "original_price": 49900,
+  "sale_price": null,
+  "sale_label": null,
+  "price_checked": "2026-12-04 13:00",
+  "verified": true,
+  "verified_by": "공홈 상품 API 검색",
+  "product_url": "https://www.uniqlo.com/kr/ko/products/E492482-000/00",
+  "image": "images/uniqlo-492482.jpg",
+  "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492482/item/krgoods_09_492482_3x4.jpg",
+  "colors": [
+   "09 BLACK",
+   "08 DARK GRAY",
+   "69 NAVY"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "official_available": true,
+  "availability_note": "일부 옵션 품절",
+  "sold_out": [
+   "08 DARK GRAY / XS",
+   "08 DARK GRAY / S",
+   "08 DARK GRAY / M",
+   "08 DARK GRAY / L",
+   "08 DARK GRAY / XL",
+   "08 DARK GRAY / XXL",
+   "08 DARK GRAY / 3XL",
+   "09 BLACK / XS",
+   "69 NAVY / XS",
+   "69 NAVY / S",
+   "69 NAVY / XL",
+   "69 NAVY / XXL",
+   "69 NAVY / 3XL"
+  ],
+  "note": "WOMEN. 본인 댓글에 사이즈 XL. 색상은 영상에서 확인 필요"
+ },
+ {
+  "id": 45,
+  "added": "2026-12-04T13:05:00+09:00",
+  "source_url": "https://www.instagram.com/reel/DgeHrCeTdCH/",
+  "influencer": "@_miiheee",
+  "ad": "표시 없음",
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-12-04 원본 게시물 확인)",
+  "brand": "유니클로",
+  "name": "후리스스커트",
+  "item_no": "492483",
+  "price": 49900,
+  "official_price": 49900,
+  "original_price": 49900,
+  "sale_price": null,
+  "sale_label": null,
+  "price_checked": "2026-12-04 13:00",
+  "verified": true,
+  "verified_by": "공홈 상품 API 검색",
+  "product_url": "https://www.uniqlo.com/kr/ko/products/E492483-000/00",
+  "image": "images/uniqlo-492483.jpg",
+  "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/492483/item/krgoods_69_492483_3x4.jpg",
+  "colors": [
+   "69 NAVY",
+   "07 GRAY",
+   "09 BLACK"
+  ],
+  "sizes": [
+   "XS",
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL"
+  ],
+  "official_available": true,
+  "availability_note": "일부 옵션 품절",
+  "sold_out": [
+   "07 GRAY / XS",
+   "07 GRAY / S",
+   "07 GRAY / XXL",
+   "07 GRAY / 3XL",
+   "09 BLACK / XS",
+   "09 BLACK / XXL",
+   "09 BLACK / 3XL",
+   "69 NAVY / XS",
+   "69 NAVY / S",
+   "69 NAVY / XXL",
+   "69 NAVY / 3XL"
+  ],
+  "note": "WOMEN. 본인 댓글에 사이즈 L. 색상은 영상에서 확인 필요"
+ },
+ {
+  "id": 46,
+  "added": "2026-12-04T13:05:00+09:00",
+  "source_url": "https://www.instagram.com/reel/DgeHrCeTdCH/",
+  "influencer": "@_miiheee",
+  "ad": "표시 없음",
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-12-04 원본 게시물 확인)",
+  "brand": "유니클로",
+  "name": "메리노V넥스웨터",
+  "item_no": "450536",
+  "price": 49900,
+  "official_price": 49900,
+  "original_price": 49900,
+  "sale_price": null,
+  "sale_label": null,
+  "price_checked": "2026-12-04 13:00",
+  "verified": true,
+  "verified_by": "공홈 상품 API 검색",
+  "product_url": "https://www.uniqlo.com/kr/ko/products/E450536-000/00",
+  "image": "images/uniqlo-450536.jpg",
+  "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/450536/item/krgoods_69_450536_3x4.jpg",
+  "colors": [
+   "69 NAVY",
+   "03 GRAY",
+   "35 BROWN",
+   "39 DARK BROWN",
+   "55 GREEN"
+  ],
+  "sizes": [
+   "S",
+   "M",
+   "L",
+   "XL",
+   "XXL",
+   "3XL",
+   "4XL"
+  ],
+  "official_available": true,
+  "availability_note": "일부 옵션 품절",
+  "sold_out": [
+   "35 BROWN / S",
+   "35 BROWN / M",
+   "35 BROWN / L",
+   "35 BROWN / XL",
+   "35 BROWN / XXL",
+   "35 BROWN / 3XL",
+   "35 BROWN / 4XL",
+   "39 DARK BROWN / L",
+   "69 NAVY / S"
+  ],
+  "note": "UNISEX. 본인 댓글에 사이즈 M. 색상은 영상에서 확인 필요"
+ },
+ {
+  "id": 47,
+  "added": "2026-12-04T13:05:00+09:00",
+  "source_url": "https://www.instagram.com/reel/DgevxKnTEtC/",
+  "influencer": "@whatsuha",
+  "ad": "표시 없음",
+  "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음. 본인이 유니클로 직원이라고 밝힘 (2026-12-04 원본 게시물 확인)",
+  "brand": "유니클로",
+  "name": "배기배럴레그진",
+  "item_no": "487973",
+  "price": null,
+  "official_price": null,
+  "original_price": null,
+  "sale_price": null,
+  "sale_label": null,
+  "price_checked": null,
+  "verified": false,
+  "product_url": null,
+  "image": null,
+  "image_url": null,
+  "colors": null,
+  "sizes": null,
+  "official_available": false,
+  "availability_note": "공홈에서 판매 종료(상품 페이지 없음)",
+  "sold_out": [],
+  "note": "캡션: 64 BLUE / 487973. 공홈에서 이 품번이 조회되지 않음(2026-12-04). 공홈의 비슷한 상품 후보: 배기배럴레그진(다리길이75cm) 482280, 배기배럴레그진(다리길이80cm·긴기장) 484807"
  }
 ]
