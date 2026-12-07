@@ -12,7 +12,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E489191-000/00",
   "image": "images/uniqlo-489191.jpg",
@@ -40,7 +40,8 @@
    "04 GRAY / S",
    "04 GRAY / M",
    "04 GRAY / L",
-   "04 GRAY / XL"
+   "04 GRAY / XL",
+   "04 GRAY / XXL"
   ],
   "ad": "광고 아님",
   "ad_evidence": "캡션에 본인이 \"(광고❌)\" 표기 (2026-11-26 원본 게시물 확인)",
@@ -69,7 +70,7 @@
   "original_price": 149000,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487931-000/00?colorDisplayCode=38",
   "image": "images/uniqlo-487931.jpg",
@@ -97,6 +98,8 @@
   "sold_out": [
    "08 DARK GRAY / XS",
    "08 DARK GRAY / S",
+   "08 DARK GRAY / M",
+   "08 DARK GRAY / L",
    "08 DARK GRAY / XL",
    "08 DARK GRAY / XXL",
    "09 BLACK / XS",
@@ -115,10 +118,12 @@
    "38 DARK BROWN / S",
    "38 DARK BROWN / M",
    "38 DARK BROWN / L",
+   "38 DARK BROWN / XL",
    "38 DARK BROWN / XXL",
    "38 DARK BROWN / 3XL",
    "41 YELLOW / XS",
    "41 YELLOW / S",
+   "41 YELLOW / M",
    "41 YELLOW / XXL",
    "41 YELLOW / 3XL"
   ],
@@ -140,7 +145,7 @@
   "original_price": 59900,
   "sale_price": 49900,
   "sale_label": "2026/12/03부터 가격인하",
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487207-000/00?colorDisplayCode=34",
   "image": "images/uniqlo-487207.jpg",
@@ -188,7 +193,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00?colorDisplayCode=26",
   "image": "images/uniqlo-487929.jpg",
@@ -241,7 +246,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E482321-000/00?colorDisplayCode=02",
   "image": "images/uniqlo-482321.jpg",
@@ -300,7 +305,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E491268-000/00",
   "image": "images/uniqlo-491268.jpg",
@@ -340,7 +345,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487185-000/00",
   "image": "images/uniqlo-487185.jpg",
@@ -418,7 +423,7 @@
    "32 BEIGE / XXL",
    "32 BEIGE / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-04",
@@ -465,6 +470,7 @@
   "availability_note": "일부 옵션 품절",
   "sold_out": [
    "09 BLACK / XS",
+   "09 BLACK / S",
    "09 BLACK / M",
    "09 BLACK / L",
    "09 BLACK / XL",
@@ -473,10 +479,13 @@
    "10 PINK / XS",
    "10 PINK / XXL",
    "10 PINK / 3XL",
+   "19 WINE / XS",
    "19 WINE / S",
    "19 WINE / M",
+   "19 WINE / L",
    "19 WINE / XXL",
    "19 WINE / 3XL",
+   "34 BROWN / S",
    "34 BROWN / M",
    "42 YELLOW / XS",
    "42 YELLOW / S",
@@ -486,7 +495,7 @@
    "42 YELLOW / XXL",
    "42 YELLOW / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -538,9 +547,25 @@
   "official_available": true,
   "availability_note": "일부 옵션 품절",
   "sold_out": [
+   "06 GRAY / XS",
+   "06 GRAY / S",
+   "06 GRAY / M",
+   "06 GRAY / L",
+   "06 GRAY / XL",
+   "06 GRAY / XXL",
+   "06 GRAY / 3XL",
+   "06 GRAY / 4XL",
+   "30 NATURAL / XS",
+   "30 NATURAL / S",
+   "30 NATURAL / M",
+   "30 NATURAL / L",
+   "30 NATURAL / XL",
+   "30 NATURAL / XXL",
+   "30 NATURAL / 3XL",
+   "30 NATURAL / 4XL",
    "34 BROWN / XS"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -595,7 +620,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -690,7 +715,7 @@
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified_by": "공홈 상품 페이지 (웹 검색으로 찾음)",
   "other_sources": [
    {
@@ -741,11 +766,12 @@
   "sold_out": [
    "62 BLUE / 23",
    "62 BLUE / 24",
+   "62 BLUE / 25",
    "62 BLUE / 26",
    "62 BLUE / 27",
    "62 BLUE / 28"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-04",
@@ -792,10 +818,9 @@
   "availability_note": "일부 옵션 품절",
   "sold_out": [
    "55 GREEN / XXL",
-   "55 GREEN / 3XL",
-   "69 NAVY / XXL"
+   "55 GREEN / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-04",
@@ -843,9 +868,10 @@
   "sold_out": [
    "34 BROWN / XS",
    "34 BROWN / XXL",
-   "34 BROWN / 3XL"
+   "34 BROWN / 3XL",
+   "76 PURPLE / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13"
+  "price_checked": "2026-12-07 11:19"
  },
  {
   "id": 25,
@@ -881,8 +907,8 @@
   "original_price": 29900,
   "sale_price": 19900,
   "sale_label": "2026/11/17부터 가격인하",
-  "official_available": true,
-  "availability_note": "일부 옵션 품절",
+  "official_available": false,
+  "availability_note": "공홈 전 옵션 품절",
   "sold_out": [
    "00 WHITE / XS",
    "00 WHITE / S",
@@ -899,13 +925,14 @@
    "35 BROWN / XXL",
    "35 BROWN / 3XL",
    "63 BLUE / XS",
+   "63 BLUE / S",
    "63 BLUE / M",
    "63 BLUE / L",
    "63 BLUE / XL",
    "63 BLUE / XXL",
    "63 BLUE / 3XL"
   ],
-  "price_checked": "2026-12-04 18:13"
+  "price_checked": "2026-12-07 11:19"
  },
  {
   "id": 26,
@@ -950,7 +977,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-04 18:13"
+  "price_checked": "2026-12-07 11:19"
  },
  {
   "id": 34,
@@ -1041,9 +1068,34 @@
   "official_available": true,
   "availability_note": "일부 옵션 품절",
   "sold_out": [
+   "01 OFF WHITE / 28",
+   "01 OFF WHITE / 29",
+   "01 OFF WHITE / 30",
+   "01 OFF WHITE / 31",
+   "01 OFF WHITE / 32",
+   "01 OFF WHITE / 33",
+   "01 OFF WHITE / 34",
+   "01 OFF WHITE / 35",
+   "01 OFF WHITE / 36",
+   "01 OFF WHITE / 38",
+   "01 OFF WHITE / 40",
+   "01 OFF WHITE / 42",
+   "03 GRAY / 28",
+   "03 GRAY / 29",
+   "03 GRAY / 30",
+   "03 GRAY / 31",
+   "03 GRAY / 32",
+   "03 GRAY / 33",
+   "03 GRAY / 34",
+   "03 GRAY / 35",
+   "03 GRAY / 36",
+   "03 GRAY / 38",
+   "03 GRAY / 40",
+   "03 GRAY / 42",
+   "30 NATURAL / 33",
    "30 NATURAL / 36"
   ],
-  "price_checked": "2026-12-04 18:13"
+  "price_checked": "2026-12-07 11:19"
  },
  {
   "id": 42,
@@ -1083,7 +1135,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-04 18:13"
+  "price_checked": "2026-12-07 11:19"
  },
  {
   "id": 44,
@@ -1100,7 +1152,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E492482-000/00",
@@ -1124,6 +1176,7 @@
   "availability_note": "일부 옵션 품절",
   "sold_out": [
    "08 DARK GRAY / XS",
+   "08 DARK GRAY / S",
    "08 DARK GRAY / M",
    "08 DARK GRAY / L",
    "08 DARK GRAY / XL",
@@ -1131,6 +1184,8 @@
    "08 DARK GRAY / 3XL",
    "09 BLACK / XS",
    "69 NAVY / XS",
+   "69 NAVY / S",
+   "69 NAVY / L",
    "69 NAVY / XL",
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
@@ -1152,7 +1207,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-04 18:13",
+  "price_checked": "2026-12-07 11:19",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E450536-000/00",
@@ -1185,6 +1240,8 @@
    "35 BROWN / 3XL",
    "35 BROWN / 4XL",
    "39 DARK BROWN / L",
+   "39 DARK BROWN / XL",
+   "55 GREEN / S",
    "69 NAVY / S"
   ],
   "note": "UNISEX. 본인 댓글에 사이즈 M. 색상은 영상에서 확인 필요"
