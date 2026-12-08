@@ -51,8 +51,8 @@
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
    }
   ],
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 2,
@@ -124,8 +124,8 @@
   ],
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 3,
@@ -171,8 +171,8 @@
   ],
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 4,
@@ -224,8 +224,8 @@
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)"
    }
   ],
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 5,
@@ -283,8 +283,8 @@
     "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-12-04 원본 게시물 확인)"
    }
   ],
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 7,
@@ -323,8 +323,8 @@
   "sold_out": [],
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
-  "platforms_checked": "2026-12-04",
-  "platforms_note": "2026-12-04 무신사·29CM 검색: 유니클로 입점 없음"
+  "platforms_checked": "2026-12-08",
+  "platforms_note": "2026-12-08 무신사 새 상품 0건(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
  {
   "id": 10,
@@ -1254,26 +1254,65 @@
   "brand": "유니클로",
   "name": "배기배럴레그진",
   "item_no": "487973",
-  "price": null,
-  "official_price": null,
-  "original_price": null,
+  "price": 59900,
+  "official_price": 59900,
+  "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": null,
-  "verified": false,
-  "product_url": null,
-  "image": null,
-  "image_url": null,
-  "colors": null,
-  "sizes": null,
-  "official_available": false,
-  "availability_note": "공홈에서 판매 종료(상품 페이지 없음)",
-  "sold_out": [],
-  "note": "캡션: 64 BLUE / 487973. 공홈에서 이 품번이 조회되지 않음(2026-12-04). 공홈의 비슷한 상품 후보: 배기배럴레그진(다리길이75cm) 482280, 배기배럴레그진(다리길이80cm·긴기장) 484807",
+  "price_checked": "2026-12-08 14:25",
+  "verified": true,
+  "product_url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
+  "image": "images/uniqlo-487973.jpg",
+  "image_url": "https://image.uniqlo.com/UQ/ST3/kr/imagesgoods/479000/item/krgoods_31_479000_3x4.jpg",
+  "colors": [
+   "31 BEIGE",
+   "12 PINK",
+   "37 BROWN",
+   "50 LIGHT GREEN",
+   "60 LIGHT BLUE",
+   "67 BLUE",
+   "68 BLUE"
+  ],
+  "sizes": [
+   "22",
+   "23",
+   "24",
+   "25",
+   "26",
+   "27",
+   "28",
+   "29",
+   "30"
+  ],
+  "official_available": true,
+  "availability_note": "게시물 색상 64 BLUE는 이 공홈 페이지 색상 목록에 없음(일부 옵션 품절)",
+  "sold_out": [
+   "12 PINK / 23",
+   "12 PINK / 24",
+   "12 PINK / 25",
+   "12 PINK / 26",
+   "12 PINK / 27",
+   "12 PINK / 28",
+   "50 LIGHT GREEN / 23",
+   "50 LIGHT GREEN / 24",
+   "50 LIGHT GREEN / 25",
+   "50 LIGHT GREEN / 26",
+   "50 LIGHT GREEN / 27",
+   "50 LIGHT GREEN / 28",
+   "60 LIGHT BLUE / 23",
+   "60 LIGHT BLUE / 24",
+   "60 LIGHT BLUE / 25",
+   "60 LIGHT BLUE / 26",
+   "60 LIGHT BLUE / 27",
+   "60 LIGHT BLUE / 28"
+  ],
+  "note": "캡션: 64 BLUE / 487973. 공홈에서 이 품번이 조회되지 않음(2026-12-04). 공홈의 비슷한 상품 후보: 배기배럴레그진(다리길이75cm) 482280, 배기배럴레그진(다리길이80cm·긴기장) 484807 / 2026-12-08: 공홈 E479000(배기배럴레그진 다리길이75cm) 페이지 제품 번호에 487973이 있어 이 페이지로 연결. 다만 64 BLUE는 이 페이지에 없어 guess.",
   "retry": {
-   "count": 2,
-   "last": "2026-12-07 11:30",
-   "note": "공홈 API로 대만·싱가포르 조회(열리지 않음), 공홈 검색어 \"배기배럴레그진\"으로 64 BLUE 상품 확인: 482280(다리길이75cm)과 484807-001(다리길이80cm·긴기장)에 64 BLUE가 있으나 품번 487973과 달라 같은 상품으로 정하지 않음"
-  }
+   "count": 3,
+   "last": "2026-12-08 14:25",
+   "note": "웹 검색(유니클로 배기배럴레그진 487973)으로 KREAM이 487973을 배기 커브 진 계열로 적은 것을 보고, 공홈 E479000 페이지 소재 표기에서 \"제품 번호: 491506,487973\" 확인. 가격·사진·색상·사이즈·품절 채움"
+  },
+  "guess": true,
+  "verified_by": "공홈 상품 페이지 (웹 검색으로 찾음). 여성 배기배럴레그진(다리길이75cm) E479000 페이지에 \"제품 번호: 491506,487973\" 표기"
  }
 ]
