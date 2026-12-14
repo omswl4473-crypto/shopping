@@ -12,7 +12,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E489191-000/00",
   "image": "images/uniqlo-489191.jpg",
@@ -71,7 +71,7 @@
   "original_price": 149000,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487931-000/00?colorDisplayCode=38",
   "image": "images/uniqlo-487931.jpg",
@@ -114,6 +114,7 @@
    "10 PINK / 3XL",
    "32 BEIGE / XS",
    "32 BEIGE / S",
+   "32 BEIGE / M",
    "38 DARK BROWN / XS",
    "38 DARK BROWN / S",
    "38 DARK BROWN / M",
@@ -145,7 +146,7 @@
   "original_price": 59900,
   "sale_price": 49900,
   "sale_label": "2026/12/03부터 가격인하",
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487207-000/00?colorDisplayCode=34",
   "image": "images/uniqlo-487207.jpg",
@@ -194,7 +195,7 @@
   "original_price": 39900,
   "sale_price": 29900,
   "sale_label": "2026/12/11부터 2026/12/17까지 기간한정가격",
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00?colorDisplayCode=26",
   "image": "images/uniqlo-487929.jpg",
@@ -253,7 +254,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E482321-000/00?colorDisplayCode=02",
   "image": "images/uniqlo-482321.jpg",
@@ -312,7 +313,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E491268-000/00",
   "image": "images/uniqlo-491268.jpg",
@@ -354,7 +355,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487185-000/00",
   "image": "images/uniqlo-487185.jpg",
@@ -432,7 +433,7 @@
    "32 BEIGE / XXL",
    "32 BEIGE / 3XL"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-08",
@@ -506,7 +507,7 @@
    "42 YELLOW / 3XL",
    "63 BLUE / XS"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -576,7 +577,7 @@
    "30 NATURAL / 4XL",
    "34 BROWN / XS"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -631,7 +632,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -726,7 +727,7 @@
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified_by": "공홈 상품 페이지 (웹 검색으로 찾음)",
   "other_sources": [
    {
@@ -784,7 +785,7 @@
    "62 BLUE / 29",
    "62 BLUE / 30"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-08",
@@ -833,7 +834,7 @@
    "55 GREEN / XXL",
    "55 GREEN / 3XL"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-08",
@@ -884,7 +885,7 @@
    "34 BROWN / 3XL",
    "76 PURPLE / 3XL"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "platforms_checked": "2026-12-11",
   "platforms_note": "2026-12-11 무신사 새 상품에 유니클로 의류 없음(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
@@ -947,7 +948,7 @@
    "63 BLUE / XXL",
    "63 BLUE / 3XL"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "platforms_checked": "2026-12-11",
   "platforms_note": "2026-12-11 무신사 새 상품에 유니클로 의류 없음(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
@@ -994,7 +995,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "platforms_checked": "2026-12-11",
   "platforms_note": "2026-12-11 무신사 새 상품에 유니클로 의류 없음(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
@@ -1118,7 +1119,7 @@
    "30 NATURAL / 35",
    "30 NATURAL / 36"
   ],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "platforms_checked": "2026-12-11",
   "platforms_note": "2026-12-11 무신사 새 상품에 유니클로 의류 없음(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
@@ -1160,7 +1161,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "platforms_checked": "2026-12-11",
   "platforms_note": "2026-12-11 무신사 새 상품에 유니클로 의류 없음(중고만 있음), 29CM·W컨셉에도 유니클로 입점 없음"
  },
@@ -1179,7 +1180,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E492482-000/00",
@@ -1214,6 +1215,7 @@
    "69 NAVY / XS",
    "69 NAVY / S",
    "69 NAVY / M",
+   "69 NAVY / L",
    "69 NAVY / XL",
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
@@ -1237,7 +1239,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E450536-000/00",
@@ -1290,7 +1292,7 @@
   "original_price": 59900,
   "sale_price": 49900,
   "sale_label": "2026/12/11부터 2026/12/17까지 기간한정가격",
-  "price_checked": "2026-12-14 11:24",
+  "price_checked": "2026-12-14 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
   "image": "images/uniqlo-487973.jpg",
