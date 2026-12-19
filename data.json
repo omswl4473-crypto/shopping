@@ -12,7 +12,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E489191-000/00",
   "image": "images/uniqlo-489191.jpg",
@@ -41,7 +41,8 @@
    "04 GRAY / M",
    "04 GRAY / L",
    "04 GRAY / XL",
-   "04 GRAY / XXL"
+   "04 GRAY / XXL",
+   "57 OLIVE / M"
   ],
   "ad": "광고 아님",
   "ad_evidence": "캡션에 본인이 \"(광고❌)\" 표기 (2026-11-26 원본 게시물 확인)",
@@ -70,7 +71,7 @@
   "original_price": 149000,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487931-000/00?colorDisplayCode=38",
   "image": "images/uniqlo-487931.jpg",
@@ -146,7 +147,7 @@
   "original_price": 49900,
   "sale_price": 39900,
   "sale_label": "2026/12/15부터 가격인하",
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487207-000/00?colorDisplayCode=34",
   "image": "images/uniqlo-487207.jpg",
@@ -196,7 +197,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487929-000/00?colorDisplayCode=26",
   "image": "images/uniqlo-487929.jpg",
@@ -225,6 +226,7 @@
    "08 DARK GRAY / XXL",
    "08 DARK GRAY / 3XL",
    "08 DARK GRAY / 4XL",
+   "26 ORANGE / XS",
    "26 ORANGE / S",
    "26 ORANGE / M",
    "26 ORANGE / L",
@@ -264,7 +266,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E482321-000/00?colorDisplayCode=02",
   "image": "images/uniqlo-482321.jpg",
@@ -323,7 +325,7 @@
   "original_price": 39900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E491268-000/00",
   "image": "images/uniqlo-491268.jpg",
@@ -365,7 +367,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E487185-000/00",
   "image": "images/uniqlo-487185.jpg",
@@ -443,7 +445,7 @@
    "32 BEIGE / XXL",
    "32 BEIGE / 3XL"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-18",
@@ -489,6 +491,7 @@
   "official_available": true,
   "availability_note": "일부 옵션 품절",
   "sold_out": [
+   "03 GRAY / L",
    "09 BLACK / XS",
    "09 BLACK / S",
    "09 BLACK / M",
@@ -498,7 +501,7 @@
    "09 BLACK / 3XL",
    "63 BLUE / XS"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -568,7 +571,7 @@
    "30 NATURAL / 4XL",
    "34 BROWN / XS"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -623,7 +626,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "also_seen": [
@@ -718,7 +721,7 @@
    "69 NAVY / XXL",
    "69 NAVY / 3XL"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified_by": "공홈 상품 페이지 (웹 검색으로 찾음)",
   "other_sources": [
    {
@@ -773,10 +776,9 @@
    "62 BLUE / 26",
    "62 BLUE / 27",
    "62 BLUE / 28",
-   "62 BLUE / 29",
    "62 BLUE / 30"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-18",
@@ -825,7 +827,7 @@
    "15 RED / 3XL",
    "69 NAVY / XXL"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "ad": "표시 없음",
   "ad_evidence": "유료 광고 표시·캡션 광고 표기 없음 (2026-11-26 원본 게시물 확인)",
   "platforms_checked": "2026-12-19",
@@ -871,7 +873,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "platforms_checked": "2026-12-19",
   "platforms_note": "2026-12-19 W컨셉 \"유니클로\" 검색: 유니클로 상품 없음(다른 브랜드 리뷰에 이름만 나옴). 무신사·29CM은 AI 에이전트 자동 활동 제한 안내로 검색 안 함(12/14 무신사 새 상품은 매거진 1건뿐). 지그재그·에이블리 유니클로 입점 없음(이전 확인)."
  },
@@ -934,7 +936,7 @@
    "63 BLUE / XXL",
    "63 BLUE / 3XL"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "platforms_checked": "2026-12-19",
   "platforms_note": "2026-12-19 W컨셉 \"유니클로\" 검색: 유니클로 상품 없음(다른 브랜드 리뷰에 이름만 나옴). 무신사·29CM은 AI 에이전트 자동 활동 제한 안내로 검색 안 함(12/14 무신사 새 상품은 매거진 1건뿐). 지그재그·에이블리 유니클로 입점 없음(이전 확인)."
  },
@@ -981,7 +983,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "platforms_checked": "2026-12-19",
   "platforms_note": "2026-12-19 W컨셉 \"유니클로\" 검색: 유니클로 상품 없음(다른 브랜드 리뷰에 이름만 나옴). 무신사·29CM은 AI 에이전트 자동 활동 제한 안내로 검색 안 함(12/14 무신사 새 상품은 매거진 1건뿐). 지그재그·에이블리 유니클로 입점 없음(이전 확인)."
  },
@@ -1103,7 +1105,7 @@
    "03 GRAY / 40",
    "03 GRAY / 42"
   ],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "platforms_checked": "2026-12-19",
   "platforms_note": "2026-12-19 W컨셉 \"유니클로\" 검색: 유니클로 상품 없음(다른 브랜드 리뷰에 이름만 나옴). 무신사·29CM은 AI 에이전트 자동 활동 제한 안내로 검색 안 함(12/14 무신사 새 상품은 매거진 1건뿐). 지그재그·에이블리 유니클로 입점 없음(이전 확인)."
  },
@@ -1145,7 +1147,7 @@
   "official_available": true,
   "availability_note": null,
   "sold_out": [],
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "platforms_checked": "2026-12-19",
   "platforms_note": "2026-12-19 W컨셉 \"유니클로\" 검색: 유니클로 상품 없음(다른 브랜드 리뷰에 이름만 나옴). 무신사·29CM은 AI 에이전트 자동 활동 제한 안내로 검색 안 함(12/14 무신사 새 상품은 매거진 1건뿐). 지그재그·에이블리 유니클로 입점 없음(이전 확인)."
  },
@@ -1164,7 +1166,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E492482-000/00",
@@ -1223,7 +1225,7 @@
   "original_price": 49900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "verified_by": "공홈 상품 API 검색",
   "product_url": "https://www.uniqlo.com/kr/ko/products/E450536-000/00",
@@ -1276,7 +1278,7 @@
   "original_price": 59900,
   "sale_price": null,
   "sale_label": null,
-  "price_checked": "2026-12-19 06:00",
+  "price_checked": "2026-12-19 12:00",
   "verified": true,
   "product_url": "https://www.uniqlo.com/kr/ko/products/E479000-000/00",
   "image": "images/uniqlo-487973.jpg",
